@@ -38,6 +38,11 @@ resource "azurerm_container_app" "api" {
     value = azurerm_container_registry.main.admin_password
   }
 
+  secret {
+    name  = "azure-openai-api-key"
+    value = azurerm_cognitive_account.openai.primary_access_key
+  }
+
   template {
     min_replicas = 1
     max_replicas = 3
@@ -51,6 +56,10 @@ resource "azurerm_container_app" "api" {
       env {
         name  = "AZURE_OPENAI_ENDPOINT"
         value = azurerm_cognitive_account.openai.endpoint
+      }
+      env {
+        name        = "AZURE_OPENAI_API_KEY"
+        secret_name = "azure-openai-api-key"
       }
       env {
         name  = "MODEL_VERSION"

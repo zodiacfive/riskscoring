@@ -3,7 +3,7 @@ variable "project" {
 }
 
 variable "region" {
-  default = "eastus"
+  default = "centralus"
 }
 
 variable "resource_group" {

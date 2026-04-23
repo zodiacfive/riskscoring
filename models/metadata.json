@@ -1,0 +1,39 @@
+{
+  "model_version": "1.0.0",
+  "algorithm": "XGBoostClassifier",
+  "training_samples": 8000,
+  "accuracy": 0.8505,
+  "auc_roc": 0.4923,
+  "features": [
+    "department_enc",
+    "access_level_enc",
+    "login_attempts_24h",
+    "failed_logins_24h",
+    "remote_access_flag",
+    "vpn_usage_flag",
+    "data_download_gb",
+    "unusual_file_access",
+    "privileged_actions_count",
+    "device_trust_score",
+    "security_patch_delay_days",
+    "anomaly_behavior_score",
+    "external_ip_flag",
+    "policy_violation_count"
+  ],
+  "feature_importance": {
+    "department_enc": 0.0723,
+    "access_level_enc": 0.0,
+    "login_attempts_24h": 0.0771,
+    "failed_logins_24h": 0.0751,
+    "remote_access_flag": 0.0794,
+    "vpn_usage_flag": 0.0747,
+    "data_download_gb": 0.0823,
+    "unusual_file_access": 0.0766,
+    "privileged_actions_count": 0.0768,
+    "device_trust_score": 0.0808,
+    "security_patch_delay_days": 0.0778,
+    "anomaly_behavior_score": 0.0807,
+    "external_ip_flag": 0.0674,
+    "policy_violation_count": 0.0792
+  }
+}
